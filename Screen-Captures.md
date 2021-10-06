@@ -1,5 +1,5 @@
-# Demo Screenshots
-Using a screen captures from a Samsung Galaxy S7
+Screen capture samples from a Samsung Galaxy S7
+
 ![Set 1](http://www.thebeautifuldribblinggame.com/wp-content/uploads/2021/10/set1c.png)
 ![Set 2](http://www.thebeautifuldribblinggame.com/wp-content/uploads/2021/10/set2b.png)
 ![Set 3](http://www.thebeautifuldribblinggame.com/wp-content/uploads/2021/10/set3.png)
