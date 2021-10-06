@@ -1,1 +1,5 @@
-This is the home for all documentation relating to the Scottish Football Results Android App Project.
+Welcome to the wiki for the Scottish Football Results Android App Project Development!
+
+The primary objective of this Phone targeted App is to enable selection of any Scottish Football League match date table standing and results, since its constitution in 1890, up to present day. A full list of features is provided in the Features page.
+
+
