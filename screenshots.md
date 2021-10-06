@@ -1,4 +1,4 @@
-# Demo Samsung S7 screenshots
+# Demo Samsung |Screenshots
 
 ![Main menu ...](http://www.thebeautifuldribblinggame.com/wp-content/uploads/2021/10/set1c.png)
 ![Main menu ...](http://www.thebeautifuldribblinggame.com/wp-content/uploads/2021/10/set2b.png)
