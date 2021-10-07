@@ -1,6 +1,6 @@
 The App uses a newly created league results collection compiled over the last decade from online resources including:- Google’s Glasgow Heralds & Evening Times, ProQuest’s Scotsman archive and the British Newspaper Archive. 
 
-As numerous newspaper result typos were uncovered during research, there exists a possibility that some may still be present in this collection.
+As numerous newspaper result typos were uncovered during research, there exists a possibility that some may still be present in this results collection.
 
 Below is a list of outstanding match details and information: 
 
