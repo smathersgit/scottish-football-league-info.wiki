@@ -1,4 +1,4 @@
-## Samsung Galaxy S7 samples
+## Samsung Galaxy S7 samples (02-Oct-21)
 
 ![Set 1](http://www.thebeautifuldribblinggame.com/wp-content/uploads/2021/10/set1c.png)
 ![Set 2](http://www.thebeautifuldribblinggame.com/wp-content/uploads/2021/10/set2b.png)
