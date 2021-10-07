@@ -1,6 +1,4 @@
-The primary objective of this Phone targeted App is to enable selection & display of any Scottish Football League match date table standing and results, since the League's constitution in 1890, up to present day. 
-
-A list of the principal features is provided below:
+The original objective of this Phone targeted App was to enable selection & display of any Scottish Football League match date table standing and results, since the League's constitution in 1890, up to present day. Other features have since been added and continue to grow: 
 
 * Match date results & League table standings for all divisions from 1890 to present
 * Home, Away, Goal Ave/Diff/Points-per-Game & Final team record League table view options
