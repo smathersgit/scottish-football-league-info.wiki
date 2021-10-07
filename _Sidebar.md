@@ -6,6 +6,7 @@
 * [Results Collection](https://github.com/smathersgit/scottishfootballresults/wiki/Results-Collection)
 * [User Guide](https://github.com/smathersgit/scottishfootballresults/wiki/User-Guide)
 * [Acknowledgements](https://github.com/smathersgit/scottishfootballresults/wiki/Acknowledgements)
+* [FAQ](https://github.com/smathersgit/scottishfootballresults/wiki/FAQ)
 * [Contact](https://github.com/smathersgit/scottishfootballresults/wiki/Contact)
 
 **Development**
