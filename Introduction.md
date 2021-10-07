@@ -2,10 +2,11 @@ The primary objective of this Phone targeted App is to enable selection & displa
 
 A list of the principal features is provided below:
 
-* Complete all-Division League Table match date standings & results from 1890 to date
-* Home, Away, Goal Ave/Diff/Points-per-Game & Final team record League Table view options
-* Colour coded team results and display options of All or Home & Away split
-* League table highlighting of Teams involved in play-offs, relegated etc. Full play-off-results
+* Match date results & League table standings for all divisions from 1890 to present
+* Home, Away, Goal Ave/Diff/Points-per-Game & Final team record League table view options
+* Display of a team's season's results in mode of All or Home & Away split
+* League table highlighting of teams involved in play-offs, promoted, relegated etc.
+* Play-off-results
 * League & Club records e.g. highest win, unbeaten runs, titles etc. Separate First Tier League record set
 * Club Information eg. Year formed, disbanded etc.
 
