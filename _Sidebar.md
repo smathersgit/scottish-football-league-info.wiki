@@ -14,5 +14,6 @@
 
 **Test**
 * [Test Framework](https://github.com/smathersgit/scottishfootballresults/wiki/Test-Framework)
+* [Target Devices](https://github.com/smathersgit/scottishfootballresults/wiki/Target-Devices)
 * [Test Cases](https://github.com/smathersgit/scottishfootballresults/wiki/Test-Cases)
 * [Test Results](https://github.com/smathersgit/scottishfootballresults/wiki/Test-Results)
