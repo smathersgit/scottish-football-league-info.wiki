@@ -1,3 +1,4 @@
+* [Wiki- Home](https://github.com/smathersgit/scottishfootballresults/wiki/Home)
 ### App
 * [Introduction](https://github.com/smathersgit/scottishfootballresults/wiki/Introduction)
 * [Features](https://github.com/smathersgit/scottishfootballresults/wiki/Features)
