@@ -1,3 +1,3 @@
-Welcome to the wiki for the non-commercial Scottish Football Results Android App Project Development!
+Welcome to the Wiki for the non-commercial Scottish Football Results Android App Project Development!
 
 This project arose through a combination of my tinkering with phone app development in my spare time and a lifelong passion for Scottish Football history. As I see it, the software will continue to be developed by myself in a separate private repository until such time that its functionality allows it to be driven solely by provision of a spreadsheet information source and some custom images. This would thus decouple its current "Scottish Football" purpose and allow for other national or regional results sets to be used.
