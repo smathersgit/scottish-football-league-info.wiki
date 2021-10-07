@@ -8,3 +8,4 @@
 * [Acknowledgements](https://github.com/smathersgit/scottishfootballresults/wiki/Acknowledgements)
 ### Development
 * [Releases](https://github.com/smathersgit/scottishfootballresults/wiki/Releases)
+* [ChangeLog](https://github.com/smathersgit/scottishfootballresults/wiki/ChangeLog)
