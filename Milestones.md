@@ -1,1 +1,1 @@
-The project's milestone and status information shall be posted here.
+The project's Milestone and progress information shall be posted here.
