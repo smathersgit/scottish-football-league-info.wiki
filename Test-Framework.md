@@ -6,5 +6,5 @@ Python scripts are used to convert an OpenDocument Spreadsheet based information
 ### Local Testing
 Tests shall be run locally using real Android phones or emulated devices created using the Android Device Manager. Skins shall be used where possible such as from the Samsung Development website.
 ### Cloud Based Testing
-There is a potential to also run the test cases on a selection of real Android devices in the Visual Studio App Centre. This capability has still to be trialled.
+There is a potential to also run the test cases on a selection of real Android devices in the [Visual Studio App Center](https://visualstudio.microsoft.com/app-center/). This capability has still to be trialled.
 
