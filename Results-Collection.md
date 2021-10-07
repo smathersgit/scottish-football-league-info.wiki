@@ -22,4 +22,4 @@ Below is a list of outstanding match details and information:
 * Queen of the South ‘A’ v Kilmarnock ‘A’ match date & result.  **(Update: 1-1 25-Apr-1955)**
 * Celtic ‘A’ v Stirling Albion ‘A’ match date & result. **(Update 1-0 07-May-1955)**
 
-If you can help with any of the above please get in touch. See [Contact](https://github.com/smathersgit/scottishfootballresults/wiki/Contact)
+If you can help with any of the above please get in touch. See [Contact](https://github.com/smathersgit/scottishfootballresults/wiki/Contact) page.
