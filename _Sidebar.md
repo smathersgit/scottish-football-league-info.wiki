@@ -10,7 +10,7 @@
 * [Contact](https://github.com/smathersgit/scottishfootballresults/wiki/Contact)
 
 **Development**
-* [Status Summary](https://github.com/smathersgit/scottishfootballresults/wiki/Status-Summary)
+* [User Issues](https://github.com/smathersgit/scottishfootballresults/wiki/User-Issues)
 * [Milestones](https://github.com/smathersgit/scottishfootballresults/wiki/Milestones)
 * [Releases](https://github.com/smathersgit/scottishfootballresults/wiki/Releases)
 * [ChangeLog](https://github.com/smathersgit/scottishfootballresults/wiki/ChangeLog)
