@@ -1,1 +1,0 @@
-Effort is currently focussed on completing the migration of the project's development to GitHub. This will include establishing Milestones and raising Issues to track work against.
