@@ -8,6 +8,6 @@ www.britishnewspaperarchive.co.uk
 
 ### Scottish Football Historical Archive
 
-Many thanks to Brian McColl for supplying me with some missing result details and kind permission to use the Club Directory as a source from his invaluable website.
+Many thanks to Brian McColl for supplying me with some missing result details and kind permission to use the Club Directory from his invaluable website as an information source.
 
 www.sfha.org.uk
