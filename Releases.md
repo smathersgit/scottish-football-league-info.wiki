@@ -4,7 +4,7 @@ Key external release dates as of 08=Oct-2021 are:
  
 ### v0.2.0-beta release (17-Dec-2021)
 Beta release. Intended for release to a limited number of users for early feedback purposes.
-If you wish to help, then please get in touch - see 
+If you wish to help, then please get in touch via [Contact](https://github.com/smathersgit/scottishfootballresults/wiki/Contact). 
 
 ### v1.0.0 release
 First release proper. May be made available on Google Play.
