@@ -1,12 +1,12 @@
 * [Wiki- Home](https://github.com/smathersgit/scottishfootballresults/wiki/Home)
 
 **App Information**
+* [Releases](https://github.com/smathersgit/scottishfootballresults/wiki/Releases)
 * [Introduction](https://github.com/smathersgit/scottishfootballresults/wiki/Introduction)
 * [Screen Captures](https://github.com/smathersgit/scottishfootballresults/wiki/Screen-Captures)
 * [Results Collection](https://github.com/smathersgit/scottishfootballresults/wiki/Results-Collection)
 * [User Guide](https://github.com/smathersgit/scottishfootballresults/wiki/User-Guide)
 * [Acknowledgements](https://github.com/smathersgit/scottishfootballresults/wiki/Acknowledgements)
-* [Releases](https://github.com/smathersgit/scottishfootballresults/wiki/Releases)
 * [FAQ](https://github.com/smathersgit/scottishfootballresults/wiki/FAQ)
 * [Contact](https://github.com/smathersgit/scottishfootballresults/wiki/Contact)
 
