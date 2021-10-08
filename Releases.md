@@ -1,6 +1,6 @@
 See [Milestones](https://github.com/smathersgit/scottishfootballresults/wiki/Milestones) for all current internal/external release dates.
 
-Key external release dates as of 08=Oct-2021 are:
+Key external release dates as of 08-Oct-2021 are:
  
 ### v0.2.0-beta release (17-Dec-2021)
 Beta release. Intended for distribution to a limited number of users for early feedback purposes.
