@@ -1,3 +1,0 @@
-This is the list of open Bugs and Feature Enhancements affecting the App User (15-Oct-2021):
-
-![issues](http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/15-10-2021-user.png)
