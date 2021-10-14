@@ -10,5 +10,5 @@ If you wish to help, then please get in touch via [Contact](https://github.com/s
 First release proper. Ideally want to make it available on Google Play.
 
 ### Internal Releases
-v0.1.1-alpha (15-Oct-2021)
+v0.1.1-alpha (15-Oct-2021) ChangeLog:
 ![](http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/15-10-2021-0_1_1_fixes.png)
