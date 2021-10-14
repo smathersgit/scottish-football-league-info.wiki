@@ -11,7 +11,7 @@
 * [Contact](https://github.com/smathersgit/scottishfootballresults/wiki/Contact)
 
 **Development**
-* [Open-User Issues](https://github.com/smathersgit/scottishfootballresults/wiki/Open-User-Issues)
+* [Open User Issues](https://github.com/smathersgit/scottishfootballresults/wiki/Open-User-Issues)
 * [Milestones](https://github.com/smathersgit/scottishfootballresults/wiki/Milestones)
 
 **Test**
