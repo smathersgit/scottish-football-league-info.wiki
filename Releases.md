@@ -11,5 +11,5 @@ First release proper. Ideally want to make it available on Google Play.
 
 **_Internal Releases_**
 
-### v0.1.1-alpha (15-Oct-2021) ChangeLog:
+### v0.1.1-alpha (15-Oct-2021) fixes:
 ![](http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/15-10-2021-0_1_1_fixes.png)
