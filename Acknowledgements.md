@@ -14,7 +14,7 @@ www.sfha.org.uk
 
 ### Historical Football Kits
 
-Team colours were obtained from the Historical Football Kits website under the site's Non-commercial uses policy.
+Team colours were obtained from the Historical Football Kits website under its Non-commercial uses policy.
 
 © Historical Football Kits and reproduced by kind permission.
 
