@@ -11,3 +11,11 @@ www.britishnewspaperarchive.co.uk
 Many thanks to Brian McColl for supplying me with some missing result details and kind permission to use the Club Directory from his invaluable website as an information source.
 
 www.sfha.org.uk
+
+### Historical Football Kits
+
+Team colours were obtained from the Historical Football Kits website under the site's Non-commercial uses policy.
+
+© Historical Football Kits and reproduced by kind permission.
+
+www.historicalkits.co.uk
