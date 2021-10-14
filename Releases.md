@@ -9,6 +9,7 @@ First release proper. Ideally want to make it available on Google Play.
 Beta release. Intended for distribution to a limited number of users for early feedback purposes.
 If you wish to help, then please get in touch via [Contact](https://github.com/smathersgit/scottishfootballresults/wiki/Contact). 
 
+
 **_Internal Releases_**
 
 ### v0.1.1-alpha (15-Oct-2021) fixes:
