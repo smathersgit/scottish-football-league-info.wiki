@@ -1,13 +1,13 @@
 Most recent test case runs:
 
 **Test 001 - Display All League Tables**
-* Real - Samsung S7 
-* v0.1.1-alpha
-* 14-Oct-2021
-* **PASS** (45 mins total test time)
+_* Real - Samsung S7 _
+_* v0.1.1-alpha_
+_* 14-Oct-2021_
+* PASS (45 mins total test time)
 
 **Test 002 - Exercise Match Date Navigation Buttons**
-* Real - Samsung S7 
-* v0.1.1-alpha
-* 14-Oct-2021
-* **Testing ...**
+_* Real - Samsung S7 _
+_* v0.1.1-alpha_
+_* 14-Oct-2021_
+* Testing ...
