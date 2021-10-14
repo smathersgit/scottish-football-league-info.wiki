@@ -13,7 +13,6 @@
 **Development**
 * [User Issues](https://github.com/smathersgit/scottishfootballresults/wiki/User-Issues)
 * [Milestones](https://github.com/smathersgit/scottishfootballresults/wiki/Milestones)
-* [ChangeLog](https://github.com/smathersgit/scottishfootballresults/wiki/ChangeLog)
 
 **Test**
 * [Test Framework](https://github.com/smathersgit/scottishfootballresults/wiki/Test-Framework)
