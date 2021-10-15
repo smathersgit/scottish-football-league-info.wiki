@@ -7,7 +7,9 @@ As numerous newspaper result typos were uncovered during research, there exists 
 Below is a list of outstanding match details and information: 
 
 😭 When Lochgelly United were awarded points for abandoned 27th Feb 1915 match vs East Stirlingshire (c. 22 Mar?)
+
 😭 When St Johnstone v Cowdenbeath match, 16th Jan 1915, not recognised by League as an official game. (c. 26 Jan?)
+
 😍 Galston v Mid-Annandale match result & date.  **(Update: 1-4 23-Apr-1924)**
 😍 Dykehead v Beith match result & date. **(Update: 5-1 28-Apr-1924)**
 😍 Helensburgh v Dykehead match result & date. **(Update: 1-0 08-Apr-1925)**
