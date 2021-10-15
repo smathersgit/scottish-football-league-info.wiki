@@ -1,3 +1,5 @@
+<img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/reshot-icon-book-of-faq.png" width="64">
+
 ### Q - Will there be an iOS version?
 A - This is not currently being planned
 
