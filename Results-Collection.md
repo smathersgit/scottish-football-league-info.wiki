@@ -1,4 +1,4 @@
-<img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/reshot-icon-collections.png" width="64">
+<img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/reshot-icon-spreadsheet.png" width="64">
 
 The App uses a newly created league results collection compiled over the last decade from online resources including:- Google’s Glasgow Heralds & Evening Times, ProQuest’s Scotsman archive and the British Newspaper Archive. 
 
