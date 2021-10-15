@@ -8,7 +8,7 @@ Most recent test case runs:
 * Real Samsung S7
 * v0.1.1-alpha
 * 14-Oct-2021
-* PASS (Duration: 45 mins)
+* 🟢 PASS (Duration: 45 mins)
 
 ***
 
@@ -16,6 +16,6 @@ Most recent test case runs:
 * Real - Samsung S7
 * v0.1.1-alpha
 * 14-Oct-2021
-* Testing ...
+* 🟡 Testing ...
 
 ***
