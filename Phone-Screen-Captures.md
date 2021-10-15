@@ -1,4 +1,4 @@
-<img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/screenshot.png" width="64">
+<img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/screenshot.png" width="40">
 
 ## Samsung Galaxy S7 samples (02-Oct-21)
 
