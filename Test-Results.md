@@ -1,3 +1,5 @@
+<img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/reshot-icon-results.png" width="64">
+
 Most recent test case runs:
 
 **Test 001 - Display All League Tables**
