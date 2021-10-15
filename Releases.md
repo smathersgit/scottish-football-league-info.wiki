@@ -1,4 +1,4 @@
-<img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/reshot-icon-schedule.png" width="64">
+<img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/reshot-icon-schedule-planning.png" width="256">
 
 See [Milestones](https://github.com/smathersgit/scottishfootballresults/wiki/Milestones) for all current internal/external release dates.
 
