@@ -1,6 +1,6 @@
 ![](http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/bnabackgnd5.png)
 
-The original objective of this Phone targeted App was to enable selection & display of any Scottish Football League match date table standing and results, since the League's constitution in 1890, up to present day. Other features have since been added and continue to evolve.
+The original objective of this Phone targeted App was to enable selection & display of any Scottish Football League match date table standing and result, since the League's constitution in 1890, up to present day. Other features have since been added and continue to evolve.
 
 **Key Features**
 
