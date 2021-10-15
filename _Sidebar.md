@@ -14,7 +14,7 @@
 * [Open User Issues](https://github.com/smathersgit/scottishfootballresults/wiki/Open-User-Issues)
 * [Milestones](https://github.com/smathersgit/scottishfootballresults/wiki/Milestones)
 
-**Test** <img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/reshot-icon-online-tests.png" width="32">
+**Test          ** <img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/reshot-icon-online-tests.png" width="16">
 * [Test Framework](https://github.com/smathersgit/scottishfootballresults/wiki/Test-Framework)
 * [Test Devices](https://github.com/smathersgit/scottishfootballresults/wiki/Test-Devices)
 * [Test Cases](https://github.com/smathersgit/scottishfootballresults/wiki/Test-Cases)
