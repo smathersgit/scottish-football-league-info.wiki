@@ -1,3 +1,5 @@
+<img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/reshot-icon-intellectual-property.png" width="64">
+
 ### The British Newspaper Archive
 
 The App background originates from an 1891 Dundee Evening Telegraph newspaper page image which is:- 
