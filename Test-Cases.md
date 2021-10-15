@@ -22,3 +22,5 @@
   * walks back through all match dates using the PREV button (100 double taps)
   * selects the last date by tapping FINAL button
 * returns to the main menu once completed
+
+***
