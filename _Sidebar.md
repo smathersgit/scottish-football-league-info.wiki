@@ -1,6 +1,7 @@
 * [Wiki- Home](https://github.com/smathersgit/scottishfootballresults/wiki/Home)
 
-**App Information**
+<img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/reshot-icon-information.png" width="16">  **App Information**
+
 * [Introduction](https://github.com/smathersgit/scottishfootballresults/wiki/Introduction)
 * [Releases](https://github.com/smathersgit/scottishfootballresults/wiki/Releases)
 * [Phone Screen Captures](https://github.com/smathersgit/scottishfootballresults/wiki/Phone-Screen-Captures)
