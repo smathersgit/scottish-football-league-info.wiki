@@ -6,13 +6,13 @@ The App background originates from an 1891 Dundee Evening Telegraph newspaper pa
 
 © The British Library Board. All rights reserved. With thanks to The British Newspaper Archive 
 
-www.britishnewspaperarchive.co.uk 
+🔗 www.britishnewspaperarchive.co.uk 
 
 ### Scottish Football Historical Archive
 
 Many thanks to Brian McColl for supplying me with some missing result details and kind permission to use the Club Directory from his invaluable website as an information source.
 
-www.sfha.org.uk
+🔗 www.sfha.org.uk
 
 ### Historical Football Kits
 
@@ -20,4 +20,4 @@ Team colours were obtained from the Historical Football Kits website under its _
 
 © Historical Football Kits and reproduced by kind permission.
 
-www.historicalkits.co.uk
+🔗 www.historicalkits.co.uk
