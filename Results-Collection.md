@@ -5,11 +5,9 @@ The App uses a newly created league results collection compiled over the last de
 As numerous newspaper result typos were uncovered during research, there exists a possibility that some may still be present in this results collection.
 
 Below is a list of outstanding match details and information: 
-
+`
 😭 When Lochgelly United were awarded points for abandoned 27th Feb 1915 match vs East Stirlingshire (c. 22 Mar?)
-
-😭 When St Johnstone v Cowdenbeath match, 16th Jan 1915, not recognised by League as an official game. (c. 26 Jan?)
-
+😭 When St Johnstone v Cowdenbeath match, 16th Jan 1915, not recognised by League as an official game. (c. 26 Jan?)``
 😍 Galston v Mid-Annandale match result & date.  **(Update: 1-4 23-Apr-1924)**
 😍 Dykehead v Beith match result & date. **(Update: 5-1 28-Apr-1924)**
 😍 Helensburgh v Dykehead match result & date. **(Update: 1-0 08-Apr-1925)**
@@ -25,5 +23,5 @@ Below is a list of outstanding match details and information:
 😍 Result of Partick Thistle ‘A’ v Queen of the South ‘A’ match of 31st Dec 1954 - was 4-0 HT. **(Update: 6-2)**
 😍 Queen of the South ‘A’ v Kilmarnock ‘A’ match date & result.  **(Update: 1-1 25-Apr-1955)**
 😍 Celtic ‘A’ v Stirling Albion ‘A’ match date & result. **(Update 1-0 07-May-1955)**
-
+`
 If you can help with any of the above please get in touch. See [Contact](https://github.com/smathersgit/scottishfootballresults/wiki/Contact) page.
