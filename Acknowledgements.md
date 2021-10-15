@@ -1,5 +1,7 @@
 <img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/reshot-icon-intellectual-property.png" width="64">
 
+***
+
 ### The British Newspaper Archive
 
 The App background originates from an 1891 Dundee Evening Telegraph newspaper page image which is:- 
@@ -8,11 +10,15 @@ The App background originates from an 1891 Dundee Evening Telegraph newspaper pa
 
 🔗 www.britishnewspaperarchive.co.uk 
 
+***
+
 ### Scottish Football Historical Archive
 
 Many thanks to Brian McColl for supplying me with some missing result details and kind permission to use the Club Directory from his invaluable website as an information source.
 
 🔗 www.sfha.org.uk
+
+***
 
 ### Historical Football Kits
 
