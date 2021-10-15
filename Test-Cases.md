@@ -7,6 +7,8 @@
 * confirms the correct League has been selected by checking Title contents against a reference list
 * returns to the main menu once completed
 
+***
+
 **Test 002 - Exercise Match Date Navigation Buttons**
 * awaits entry to the Main Menu
 * selects "League Tables and Results" button option from the Main Menu
