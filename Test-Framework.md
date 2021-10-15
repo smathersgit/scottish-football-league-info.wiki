@@ -1,3 +1,5 @@
+<img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/reshot-icon-cloud.png" width="64">
+
 ### UITest
 The Xamarin.UITest C# testing framework shall be used to test the App's functionality on a number of targeted Android devices. Some preliminary test cases have been successfully executed locally using this framework via Visual Studio's Test Explorer.
 
