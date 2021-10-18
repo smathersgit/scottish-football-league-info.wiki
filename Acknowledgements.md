@@ -22,7 +22,7 @@ Many thanks to Brian McColl for supplying me with some missing result details an
 
 ### Historical Football Kits
 
-Team colours were obtained from the Historical Football Kits website under its _Non-commercial use_ policy.
+Thanks to Dave Moor for approval to use graphic images from his website. These are
 
 © Historical Football Kits and reproduced by kind permission.
 
