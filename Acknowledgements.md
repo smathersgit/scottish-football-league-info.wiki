@@ -14,7 +14,7 @@ The App background originates from an 1891 Dundee Evening Telegraph newspaper pa
 
 ### Scottish Football Historical Archive
 
-Many thanks to Brian McColl for supplying me with some missing result details and kind permission to use the Club Directory from his invaluable website as an information source.
+Many thanks to Brian McColl for supplying me with some missing result details and kind permission to use the Club Directory from his invaluable website as an information source. A special thank you to Brian for volunteering to be the first App tester (v0.1.1-alpha) and highlighting a number of issues which should be mostly resolved by the next release.
 
 🔗 www.sfha.org.uk
 
