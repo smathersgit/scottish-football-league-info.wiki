@@ -22,7 +22,7 @@ Many thanks to Brian McColl for supplying me with some missing result details an
 
 ### Historical Football Kits
 
-Thanks to Dave Moor for approval to use graphic images from his website. These are
+Thanks to Dave Moor for approval to use the awesome kit graphic images from his website. These are
 
 © Historical Football Kits and reproduced by kind permission.
 
