@@ -2,6 +2,12 @@
 
 ***
 
+### Various
+
+Club crests and sponsor's logos which appear in a number of App images are the intellectual property of their respective owners.
+
+***
+
 ### The British Newspaper Archive
 
 The App background originates from an 1891 Dundee Evening Telegraph newspaper page image which is:- 
