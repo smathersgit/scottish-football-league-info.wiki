@@ -14,7 +14,7 @@ If you wish to help, then please get in touch via [Contact](https://github.com/s
 
 **_Internal Releases_**
 
-### v0.1.2-alpha (22-Oct-2021) fixes:
+### v0.1.2-alpha (20-Oct-2021) fixes:
 ![](http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/22-10-2021-0_1_2_fixes.png)
 
 ### v0.1.1-alpha (15-Oct-2021) fixes:
