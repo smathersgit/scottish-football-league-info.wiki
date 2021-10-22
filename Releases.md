@@ -2,7 +2,7 @@
 
 See [Milestones](https://github.com/smathersgit/scottishfootballresults/wiki/Milestones) for all current internal/external release dates.
 
-**_External releases (plan as of 15-Oct-2021):_**
+**_External releases (plan as of 22-Oct-2021):_**
  
 ### v1.0.0 release (29-Apr-2022)
 First release proper. Ideally want to make it available on Google Play.
