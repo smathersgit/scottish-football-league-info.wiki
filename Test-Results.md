@@ -15,7 +15,7 @@ Most recent test case runs:
 * Real - Samsung S7
 * v0.1.2-alpha
 * 21-Oct-2021
-* TBD
+* 🟢 PASS
 
 ***
 
