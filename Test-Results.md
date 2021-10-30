@@ -14,7 +14,7 @@ Most recent test case runs:
 * Real - Samsung S7
 * v0.1.3-alpha
 * 30-Oct-2021
-* TBD
+* 🟢 PASS
 
 ***
 **Test 001 - Display All League Tables**
