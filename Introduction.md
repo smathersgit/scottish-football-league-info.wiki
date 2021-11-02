@@ -10,7 +10,10 @@ The original objective of this Phone targeted App was to enable selection & disp
 * League table highlighting of teams involved in play-offs, promoted, relegated etc. ⚽ 
 * Play-off-results ⚽ 
 * League & Club records e.g. highest win, unbeaten runs, titles etc. Separate First Tier League record set ⚽ 
-* Club Information eg. Year formed, disbanded etc. ⚽ 
-* 🆕 Club kits courtesy of [Historical Football Kits](http://www.historicalkits.co.uk). 🆕 
+* Club Information eg. Year founded, disbanded, nicknames, ground, location etc. ⚽ 
+* Club kit images courtesy of [Historical Football Kits](http://www.historicalkits.co.uk) ⚽ 
+* 🆕 Zoom-in from Scotland Map to Club ground using OpenStreetMaps 🆕 
+* 🆕 Single tap in Club Information to Club Wikipedia page 🆕 
+
 
 
