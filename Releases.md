@@ -14,19 +14,19 @@ If you wish to help, then please get in touch via [Contact](https://github.com/s
 
 **_Internal Releases_**
 
-### v0.1.4-alpha (05-Nov-2021) fixes:
+### v0.1.4-alpha (05-Nov-2021) changes:
 ![](http://thebeautifuldribblinggame.com/wp-content/uploads/2021/11/04-11-2021-0_1_4_fixes.png)
 
-### v0.1.3-alpha (29-Oct-2021) fixes:
+### v0.1.3-alpha (29-Oct-2021) changes:
 ![](http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/29-10-2021-0_1_3_fixes2.png)
 
-### v0.1.2-alpha (20-Oct-2021) fixes:
+### v0.1.2-alpha (20-Oct-2021) changes:
 ![](http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/22-10-2021-0_1_2_fixes2.png)
 
-### v0.1.1-alpha (15-Oct-2021) fixes:
+### v0.1.1-alpha (15-Oct-2021) changes:
 ![](http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/15-10-2021-0_1_1_fixes2.png)
 
-### v0.1.0-alpha (08-Oct-2021) fixes:
+### v0.1.0-alpha (08-Oct-2021) changes:
 Below is a list of changes (since 02-Aug-2021) made prior to the introduction of proper version control:
 
 * 03-Oct-21 – Start of project migration to GitHub
