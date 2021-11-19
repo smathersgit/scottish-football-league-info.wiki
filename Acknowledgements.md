@@ -6,7 +6,7 @@
 
 Club crests and sponsor's logos which appear in a number of App images are the intellectual property of their respective owners.
 
-Thanks to Aberdeen, Cove Rangers & Falkirk for permission to use their club crests.
+Thanks to Aberdeen, Cove Rangers, Dunfermline Athletic & Falkirk for permission to use their club crests.
 
 ***
 
