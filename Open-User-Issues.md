@@ -1,5 +1,5 @@
 <img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/reshot-icon-bug.png" width="64">
 
-This is the list of the Open Bugs and Feature Enhancements affecting the App User (19-Nov-2021):
+This is the list of the Open Bugs and Feature Enhancements affecting the App User (26-Nov-2021):
 
-![issues](http://thebeautifuldribblinggame.com/wp-content/uploads/2021/11/19-11-2021-user.png)
+![issues](http://thebeautifuldribblinggame.com/wp-content/uploads/2021/11/26-11-2021-user.png)
