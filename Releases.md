@@ -14,10 +14,10 @@ If you wish to help, then please get in touch via [Contact](https://github.com/s
 
 **_Internal Releases_**
 
-### v0.1.6-alpha (19-Nov-2021) changes:
+### v0.1.7-alpha (26-Nov-2021) changes:
 ![](http://thebeautifuldribblinggame.com/wp-content/uploads/2021/11/26-11-2021-0_1_7_fixes.png)
 
-### v0.1.7-alpha (19-Nov-2021) changes:
+### v0.1.6-alpha (19-Nov-2021) changes:
 ![](http://thebeautifuldribblinggame.com/wp-content/uploads/2021/11/19-11-2021-0_1_6_fixes.png)
 
 ### v0.1.5-alpha (11-Nov-2021) changes:
