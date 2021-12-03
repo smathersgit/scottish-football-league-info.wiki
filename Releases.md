@@ -2,7 +2,7 @@
 
 See [Milestones](https://github.com/smathersgit/scottishfootballresults/wiki/Milestones) for all current internal/external release dates.
 
-**_External releases (plan as of 26-Nov-2021):_**
+**_External releases (plan as of 03-Dec-2021):_**
  
 ### v1.0.0 release (29-Apr-2022)
 First release proper. Ideally want to make it available on Google Play.
@@ -13,6 +13,8 @@ If you wish to help, then please get in touch via [Contact](https://github.com/s
 
 
 **_Internal Releases_**
+### v0.1.8-alpha (03-dec-2021) changes:
+![](http://thebeautifuldribblinggame.com/wp-content/uploads/2021/12/03-12-2021-0_1_8_fixes.png)
 
 ### v0.1.7-alpha (26-Nov-2021) changes:
 ![](http://thebeautifuldribblinggame.com/wp-content/uploads/2021/11/26-11-2021-0_1_7_fixes.png)
