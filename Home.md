@@ -6,4 +6,4 @@ This project arose through a combination of my tinkering with phone app developm
 
 Sample screen captures below from a recent App build. These and others can be found at [Phone Screen Captures](https://github.com/smathersgit/scottishfootballresults/wiki/Phone-Screen-Captures).
 
-![Set 5](http://www.thebeautifuldribblinggame.com/wp-content/uploads/2021/10/set5d.png)
+![Intro1](http://www.thebeautifuldribblinggame.com/wp-content/uploads/2021/12/intro1.png)
