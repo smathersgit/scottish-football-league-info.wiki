@@ -6,7 +6,7 @@
 
 Club crests and sponsor's logos which appear in a number of App images are the intellectual property of their respective owners.
 
-Thanks to Aberdeen, Cove Rangers, Dunfermline Athletic & Falkirk for permission to use their club crests.
+Thanks to all of the Clubs that have so far given permission to use their club crests.
 
 ***
 
@@ -35,5 +35,13 @@ Thanks to Dave Moor for approval to use the awesome kit graphic images from his 
 © Historical Football Kits and reproduced by kind permission.
 
 🔗 www.historicalkits.co.uk
+
+***
+
+### Pie and Bovril
+
+Thanks to Dave MacDonald for approval to use the Pie and Bovril site as the App's Fan Forum.
+
+🔗 www.pieandbovril.com
 
 ***
