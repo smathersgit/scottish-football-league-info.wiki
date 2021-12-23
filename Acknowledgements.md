@@ -2,11 +2,14 @@
 
 ***
 
-### Various
+### Miscellaneous
 
 Club crests and sponsor's logos which appear in a number of App images are the intellectual property of their respective owners.
 
-Thanks to all of the Clubs that have so far given permission to use their club crests.
+***
+### Clubs
+
+Thanks to all of the Clubs that have so far given permission to use their club crests. These are all Copyright by their respective Clubs.
 
 ***
 
