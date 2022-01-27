@@ -1,8 +1,6 @@
 <img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/reshot-icon-schedule-planning.png" width="64">
 
-See [Milestones](https://github.com/smathersgit/scottishfootballresults/wiki/Milestones) for all current internal/external release dates.
-
-**_Final releases (plan as of 24-Dec-2021):_**
+**_Release Plan as of 27-Jan-2022:_**
  
 ### v1.0.0 release (29-Apr-2022)
 First release proper. Ideally want to make it available on Google Play.
