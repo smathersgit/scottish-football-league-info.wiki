@@ -1,9 +1,9 @@
 <img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/reshot-icon-schedule-planning.png" width="64">
 
-**_Release Plan as of 27-Jan-2022:_**
+**_Plan as of 27-Jan-2022:_**
  
-### v1.0.0 release (29-Apr-2022)
-First release proper. Ideally want to make it available on Google Play.
+### v1.0.0
+ - release date 29-Apr-2022 on Google Play
 
 **_Beta Releases_**
 ### v0.2.3-beta
@@ -13,7 +13,7 @@ First release proper. Ideally want to make it available on Google Play.
  - release expected 25-Feb-2022
 
 ### v0.2.1-beta (28-Jan-2022) changes:
- * Records generated from results up to 26th January
+ * Records generated from results up to 26th January 2022
  * Set minimum support version to Android 7.0 (Nougat)
  * Fixed improper calls in XAML screen layout
  * Reversed Stirling Albion and King's Park association
@@ -32,4 +32,4 @@ First release proper. Ideally want to make it available on Google Play.
  * Non-firing website links fix  
 
 Beta releases are intended for distribution to a limited number of users for feedback purposes.
-If you wish to help, then please get in touch via [Contact](https://github.com/smathersgit/scottishfootballresults/wiki/Contact). 
+If you wish to get involved then please get in touch via [Contact](https://github.com/smathersgit/scottishfootballresults/wiki/Contact). 
