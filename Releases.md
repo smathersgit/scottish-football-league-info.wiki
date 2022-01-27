@@ -19,7 +19,7 @@
  * Reversed Stirling Albion and King's Park association
  * Use of XAML compiler where possible
  * Speeded up League table generation
- * Update App icon to match theme colours
+ * Updated App icon and splash screen to match theme colours
  * Use of threading to reduce frame skipping
 
 ### v0.2.0-beta (24-Dec-2021) changes:
