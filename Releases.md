@@ -8,19 +8,21 @@ See [Milestones](https://github.com/smathersgit/scottishfootballresults/wiki/Mil
 First release proper. Ideally want to make it available on Google Play.
 
 **_Beta Releases_**
-### v0.2.3-beta (25-Mar-2022)
+### v0.2.3-beta
+ - release expected 25-Mar-2022
 
-### v0.2.2-beta (25-Feb-2022)
+### v0.2.2-beta
+ - release expected 25-Feb-2022
 
 ### v0.2.1-beta (28-Jan-2022) changes:
+ * Records generated from results up to 26th January
  * Set minimum support version to Android 7.0 (Nougat)
- * Fix improper calls in layout generation
+ * Fixed improper calls in XAML screen layout
  * Reversed Stirling Albion and King's Park association
  * Use of XAML compiler where possible
  * Speeded up League table generation
  * Update App icon to match theme colours
  * Use of threading to reduce frame skipping
- * Records generated from results up to 26th January
 
 ### v0.2.0-beta (24-Dec-2021) changes:
  * Main Menu "League Tables and Results" option renamed "League Archive"
