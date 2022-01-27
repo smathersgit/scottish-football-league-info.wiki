@@ -8,3 +8,6 @@ A - This app is non-commercial and will therefore be free (with no ads!)
 
 ### Q - Will this app be made available on the Google Play App Store?
 A - The plan is to but when will be gated of course by the App's stability
+
+### Q - What is the minimum version of Android being supported?
+A - Due to browser compatibility issues, this will be Android 7.0 (Nougat)
