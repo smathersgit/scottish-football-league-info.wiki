@@ -8,5 +8,5 @@ Milestones. Please note that these dates are subject to change:
 
 ### v0.2.3-beta (25-Mar-2022)
 
-### v1.0.0 release (29-Apr-2022) 
+### v1.0.0 (29-Apr-2022) 
 
