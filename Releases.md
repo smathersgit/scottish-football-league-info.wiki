@@ -14,7 +14,7 @@
 
 ### v0.2.1-beta (28-Jan-2022) changes:
  * Records generated from results up to 26th January 2022
- * Set minimum support version to Android 7.0 (Nougat)
+ * Set minimum supported version to Android 7.0 (Nougat)
  * Fixed improper calls in XAML screen layout
  * Reversed Stirling Albion and King's Park association
  * Use of XAML compiler where possible
