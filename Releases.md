@@ -24,8 +24,8 @@
 
 ### v0.2.0-beta (24-Dec-2021) changes:
  * Main Menu "League Tables and Results" option renamed "League Archive"
- * Added SPFL YouTube channel
- * Added Montrose and Kelty Hearts Club crests
+ * Added "Match Highlights" SPFL YouTube channel link 
+ * Use of Montrose and Kelty Hearts Club crests 
  * Link to Pie and Bovril Forums on Main Menu 
  * SFHA website link added
  * Fixed hang on ground selection when no available internet
