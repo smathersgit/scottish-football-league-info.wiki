@@ -13,13 +13,14 @@
  - release expected 25-Feb-2022
 
 ### v0.2.1-beta (28-Jan-2022) changes:
+ * Fixed Lochgelly United ground location typo causing crash
  * Records generated from results up to 26th January 2022
  * Set minimum supported version to Android 7.0 (Nougat)
  * Fixed improper calls in XAML screen layout
- * Reversed Stirling Albion and King's Park association
+ * Corrected Stirling Albion and King's Park association
  * Use of XAML compiler where possible
  * Speeded up League table generation
- * Updated App icon and splash screen to match theme colours
+ * Changed App icon and splash screen to match theme colours
  * Use of threading to reduce frame skipping
 
 ### v0.2.0-beta (24-Dec-2021) changes:
