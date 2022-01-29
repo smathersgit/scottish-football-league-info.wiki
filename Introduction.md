@@ -13,9 +13,9 @@ The original objective of this Phone targeted App was to enable selection & disp
 * Club Information eg. Year founded, disbanded, nicknames, ground, location etc. ⚽ 
 * Club kit images courtesy of [Historical Football Kits](http://www.historicalkits.co.uk) ⚽ 
 * Zoom-in from Scotland Map to Club ground using OpenStreetMaps ⚽ 
-* Single tap in Club Information to Club' Website [and Wikipedia] page ⚽ 
-* Use of NLS Maps for old ground locations 🆕 
-* League summary, with Position, and table selection from Club Information page 🆕 
+* Single tap in Club Information to Club' Website [or Wikipedia] page ⚽ 
+* Use of NLS Maps for old ground locations ⚽ 
+* League summary, with Position, and table selection from Club Information page ⚽ 
 
 
 
