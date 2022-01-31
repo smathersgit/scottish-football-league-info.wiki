@@ -1,6 +1,6 @@
 <img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/reshot-icon-schedule-planning.png" width="64">
 
-**_Plan as of 27-Jan-2022:_**
+**_Plan as of 31-Jan-2022:_**
  
 ### v1.0.0
  - release date 29-Apr-2022 on Google Play
@@ -9,8 +9,13 @@
 ### v0.2.3-beta
  - release expected 25-Mar-2022
 
-### v0.2.2-beta
- - release expected 25-Feb-2022
+### v0.2.2-beta (31-Jan-2022) changes:
+ * Airdrie United now highlighted as having been relegated in Season 2009-10
+ * Highlighting of Motherwell & Falkirk non play-off status in Season 2002-03
+ * Removed erroneous Kelty Hearts season type records
+ * Fixed crash when selecting Leith Athletic Club Information
+ * Added back navigation if selecting header button in a club’s league summary page
+ * Information on Cambuslang going defunct added
 
 ### v0.2.1-beta (28-Jan-2022) changes:
  * Fixed Lochgelly United ground location typo causing crash
