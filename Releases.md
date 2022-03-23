@@ -8,8 +8,8 @@
 **_Beta Releases_**
 ### v0.2.3-beta
  - release expected 25-Mar-2022
- * Update background image attribution
  * Remove hidden weblinks from Copyright page
+ * Update background image attribution
  * Remove map related code from WebView
  * Add selection button for a club's per-season League summary
  * Implement map overlay phase-over using slider control
