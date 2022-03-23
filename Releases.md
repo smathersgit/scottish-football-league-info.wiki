@@ -21,7 +21,6 @@
  * Incorrect standings in 2019-20 League Two
  * Bottom six teams not highlighted red in 2016-17 Premiership
  * Remove unnecessary stacklayouts if grids present
- * Enable landscape mode
  * Add new background image and fix its aspect ratio
  * Enable landscape mode
  * Refactor XAML content page files
