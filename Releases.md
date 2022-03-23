@@ -8,6 +8,23 @@
 **_Beta Releases_**
 ### v0.2.3-beta
  - release expected 25-Mar-2022
+ * Add selection button for a club's per-season League summary
+ * Implement map overlay phase-over using slider control
+ * Add ground map pin android enhancement
+ * Switch ground map solution to BruTile/Mapsui
+ * Change colour theme to suit new background
+ * Split Club's Information page into sub-pages
+ * Add Tier 1 and All Tier sub-pages to League Records
+ * Group League Clubs list into sub-pages
+ * Add sub-pages to Main Menu including Web Links
+ * Disable ground maps feature pending tile server usage policy solution
+ * Incorrect standings in 2019-20 League Two
+ * Bottom six teams not highlighted red in 2016-17 Premiership
+ * Remove unnecessary stacklayouts if grids present
+ * Enable landscape mode
+ * Add new background image and fix its aspect ratio
+ * Enable landscape mode
+ * Refactor XAML content page files
 
 ### v0.2.2-beta (31-Jan-2022) changes:
  * Airdrie United now highlighted as having been relegated in Season 2009-10
