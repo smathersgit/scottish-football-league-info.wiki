@@ -10,7 +10,7 @@
  - release expected 25-Mar-2022
  * Add selection button for a club's per-season League summary
  * Implement map overlay phase-over using slider control
- * Add ground map pin android enhancement
+ * Add ground map pin
  * Switch ground map solution to BruTile and Mapsui
  * Change colour theme to suit new background
  * Split Club's Information page into sub-pages
