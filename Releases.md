@@ -1,9 +1,9 @@
 <img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/reshot-icon-schedule-planning.png" width="64">
 
-**_Plan as of 31-Jan-2022:_**
+**_Plan as of 23-Mar-2022:_**
  
 ### v1.0.0
- - release date 29-Apr-2022 on Google Play
+ - release date 29-May-2022 on Google Play
 
 **_Beta Releases_**
 ### v0.2.3-beta
@@ -11,7 +11,7 @@
  * Add selection button for a club's per-season League summary
  * Implement map overlay phase-over using slider control
  * Add ground map pin android enhancement
- * Switch ground map solution to BruTile/Mapsui
+ * Switch ground map solution to BruTile and Mapsui
  * Change colour theme to suit new background
  * Split Club's Information page into sub-pages
  * Add Tier 1 and All Tier sub-pages to League Records
