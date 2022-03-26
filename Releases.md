@@ -6,8 +6,13 @@
  - release date 29-May-2022 on Google Play
 
 **_Beta Releases_**
-### v0.2.3-beta
- - release expected 25-Mar-2022
+
+### v0.2.3-beta (26-Mar-2022) changes:
+ * Fix website links for former League clubs
+ * Release build bug fix and minor updates
+ * Add icons to main menu and weblink buttons
+ * Add custom image to map slider control
+ * Add multiple map attribution support as required by maptiler
  * Remove hidden weblinks from Copyright page
  * Update background image attribution
  * Remove map related code from WebView
