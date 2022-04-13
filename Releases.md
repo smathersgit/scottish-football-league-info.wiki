@@ -1,11 +1,24 @@
 <img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/reshot-icon-schedule-planning.png" width="64">
 
-**_Plan as of 23-Mar-2022:_**
+**_Plan as of 13-Apr-2022:_**
  
 ### v1.0.0
  - release date 29-May-2022 on Google Play
 
 **_Beta Releases_**
+
+### v0.2.4-beta (TBD) changes:
+ * Remove scrollview usage from league table page
+ * Reduce height of club header buttons
+ * Update league results and league split club data
+ * Update Cowdenbeath, Armadale, and Annan club info
+ * Re-enable ground map feature
+ * Change ground map references to only use NLS tiles from Maptiler
+ * Add club location map to club general info page
+ * Add map attribution labels which launch sites on hybridwebview
+ * Add sub-menu to club info seasons option
+ * Update ground map tiles selection method
+ * Introduce map tile caching for offline use
 
 ### v0.2.3-beta (26-Mar-2022) changes:
  * Fix website links for former League clubs
