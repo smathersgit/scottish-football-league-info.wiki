@@ -8,6 +8,9 @@
 **_Beta Releases_**
 
 ### v0.2.4-beta (TBD) changes:
+ * Rename app to Scottish Football League Info in prep for Google Play
+ * Fix Alloa & Clyde related zero length map tile images
+ * Replace Berwick Rangers map tiles with detailed ones
  * Remove scrollview usage from league table page
  * Reduce height of club header buttons
  * Update league results and league split club data
