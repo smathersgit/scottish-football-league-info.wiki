@@ -2,8 +2,8 @@
 
 Comprehensive club information plus full results & tables from 1890 to date.
 
+Please send any feedback to:
+app@thebeautifuldribblinggame.com
 
-
-Sample screen captures below from a recent App build. Other samples can be found in the [User Guide](https://github.com/smathersgit/scottishfootballresults/wiki/User-Guide).
 
 ![Intro1](http://www.thebeautifuldribblinggame.com/wp-content/uploads/2021/12/intro1.png)
