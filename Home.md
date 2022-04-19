@@ -17,7 +17,7 @@ A unique app containing a wealth of Scottish Football League related features:-
  - Full end-of-season play-off results
  - Club's season league results options of All, Home, or Away display format
 
-Regular updates incorporating new club information plus issue fixes.
+Regular updates incorporating new club information plus other enhancements.
  
 Please send any feedback to:
 
