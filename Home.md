@@ -1,7 +1,6 @@
 <span><img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2022/04/iconnew.png" width="32"> <b>Scottish Football League Info App</b></span>
 
-This app provides a wealth of information on past and present member clubs of the Scottish Football League.
-
+Comprehensive club information plus full league results & tables from 1890 to date.
 
 
 
