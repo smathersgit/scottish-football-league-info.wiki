@@ -9,8 +9,10 @@ A unique app containing a wealth of Scottish Football League related features:-
  - Miscellaneous records for both Tier 1 and All Tiers leagues, e.g. highest win, defeat etc.  
  - Display of historic ground locations, where known, on present and old maps and with overlays
  - Quick launch of clubs' official websites and history pages
- - Full league winners list for all divisions from 1890 to 2022
- - Walking of match dates League standings and results
+ - League tables and results for all divisions from 1890 to 2022
+ - Coloured Election, Promotion and Relegation  
+ - Real-time league match date navigation showing table standings and results for that day
+ - Display of club's full season league results with All, Home only, or Away only options
  
 from its inception in 1890 to 2022. Includes:-
 
