@@ -1,4 +1,4 @@
-<img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2022/04/iconnew.png" width="32"><h1>Scottish Football League Info App</h1></img>
+<img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2022/04/iconnew.png" width="32"><h1>Scottish Football League Info App</h1>
 
 Welcome to the Wiki for the non-commercial **Scottish Football League Info** Android App Project Development! ![](http://thebeautifuldribblinggame.com/wp-content/uploads/2021/08/android-6-32.png)
 
