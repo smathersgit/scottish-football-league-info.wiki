@@ -1,6 +1,6 @@
 <img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2022/04/iconnew.png"  width="16">
 
-* [Description](https://github.com/smathersgit/scottishfootballresults/wiki/Scottish-Football-League-Info)
+* [App Information](https://github.com/smathersgit/scottishfootballresults/wiki/Home)
 * [Feature Summary](https://github.com/smathersgit/scottishfootballresults/wiki/Feature-Summary)
 * [Releases](https://github.com/smathersgit/scottishfootballresults/wiki/Releases)
 * [Results Collection](https://github.com/smathersgit/scottishfootballresults/wiki/Results-Collection)
