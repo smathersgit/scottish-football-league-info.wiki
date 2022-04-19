@@ -6,7 +6,7 @@ A unique app containing a wealth of Scottish Football League related features:-
  - General information on all past and present league clubs, from Aberdeen to Vale of Leven
  - Latest club strip images or that last used by former clubs prior to leaving the league
  - League appearances and titles summary
- - Selectable season-by-season club final standings list for quick full table and results access 
+ - Selectable season-by-season club final standings for quick full table and results access 
  - Miscellaneous records for both Tier 1 and All Tiers leagues, e.g. highest win, defeat etc.  
  - Display of historic ground locations, where known, on present and old offline maps
  - Quick launch of clubs' official websites and history pages
