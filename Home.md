@@ -24,4 +24,4 @@ Please send any feedback to:
 app@thebeautifuldribblinggame.com
 
 
-![Intro1](http://www.thebeautifuldribblinggame.com/wp-content/uploads/2021/12/intro1.png)
+![Intro1](http://thebeautifuldribblinggame.com/wp-content/uploads/2022/04/sample.png)
