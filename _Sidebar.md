@@ -1,4 +1,4 @@
-<img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2022/04/iconnew.png"  width="16">
+<img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2022/04/sfli.png"  width="16">
 
 * [Home](https://github.com/smathersgit/scottishfootballresults/wiki/Home)
 * [Releases](https://github.com/smathersgit/scottishfootballresults/wiki/Releases)
