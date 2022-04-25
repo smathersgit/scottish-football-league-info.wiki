@@ -1,4 +1,4 @@
-<span><img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2022/04/iconnew.png" width="64"> <b>Scottish Football League Info App</b></span>
+<span><img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2022/04/sfli.png" width="64"> <b>Scottish Football League Info App</b></span>
 
 Comprehensive club information plus full results & tables from 1890 to date.
 
