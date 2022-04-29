@@ -1,13 +1,13 @@
 <img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/reshot-icon-schedule-planning.png" width="64">
 
-**_Plan as of 13-Apr-2022:_**
+**_Plan as of 29-Apr-2022:_**
  
 ### v1.0.0
  - release date 29-May-2022 on Google Play
 
 **_Beta Releases_**
 
-### v0.2.4-beta (TBD) changes:
+### v0.2.4-beta (T29-Apr-2022) changes:
  * Various formatting and code tidy changes
  * Change logo and splashscreen android enhancement user
  * Add a Privacy Policy page to About options
