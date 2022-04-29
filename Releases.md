@@ -8,6 +8,12 @@
 **_Beta Releases_**
 
 ### v0.2.4-beta (TBD) changes:
+ * Various formatting and code tidy changes
+ * Change logo and splashscreen android enhancement user
+ * Add a Privacy Policy page to About options
+ * Make Records the last option
+ * Update 3rd Lanark's grounds with Victoria Park location
+ * Add League History pages
  * Rename app to Scottish Football League Info in prep for Google Play
  * Fix Alloa & Clyde related zero length map tile images
  * Replace Berwick Rangers map tiles with detailed ones
