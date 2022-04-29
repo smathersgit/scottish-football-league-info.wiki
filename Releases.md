@@ -7,7 +7,7 @@
 
 **_Beta Releases_**
 
-### v0.2.4-beta (T29-Apr-2022) changes:
+### v0.2.4-beta (29-Apr-2022) changes:
  * Various formatting and code tidy changes
  * Change logo and splashscreen android enhancement user
  * Add a Privacy Policy page to About options
