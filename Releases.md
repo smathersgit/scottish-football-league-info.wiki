@@ -8,6 +8,7 @@
 **_Beta Releases_**
 
 ### v0.2.4-beta (29-Apr-2022) changes:
+ * Fix map related memory leak
  * Various formatting and code tidy changes
  * Change logo and splashscreen android enhancement user
  * Add a Privacy Policy page to About options
