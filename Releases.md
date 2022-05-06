@@ -5,16 +5,16 @@ Releases v0.2.4-beta and above are now being made available via Google Play's In
 ### v0.2.5-beta (06-May-2022) changes:
 
  Google pre-launch test fixes:
- * Enhance network security configuration
- * Address accessibility touch target size issue
- * Change contrast of league navigation buttons
+ * Enhancement of network security configuration
+ * Accessibility touch target size increased
+ * Contrast improvement to league navigation buttons
 
  Other updates:
- * Change footer button colour scheme
- * Fix Club Info & League season nesting due to rapid selection
- * Remove grid row spacing
- * Add web link disclaimer and picture acknowledgements
- * Implement map versioning to avoid unnecessary tile file unzipping
+ * Footer button colour scheme changed
+ * Fix for Club Info & League season nesting due to rapid selection
+ * Minor cosmetic adjustments
+ * Web link disclaimer and picture acknowledgements added
+ * Map file set versioning introduced to avoid unnecessary file unarchiving
 
 ### v0.2.4-beta (29-Apr-2022) changes:
  * Fix map related memory leak
