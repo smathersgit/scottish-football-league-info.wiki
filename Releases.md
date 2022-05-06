@@ -3,7 +3,6 @@
 Releases v0.2.4-beta and above are now being made available via Google Play's Internal Test process!
 
 ### v0.2.5-beta (06-May-2022) changes:
-Released: 06-May-2022
 
  Google pre-launch test fixes:
  * Enhance network security configuration
