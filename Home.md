@@ -21,7 +21,7 @@ Regular updates incorporating new club information plus other enhancements.
  
 Please send any feedback to:
 
-app@thebeautifuldribblinggame.com
+stewart_mathers@yahoo.com
 
 
 ![Intro1](http://thebeautifuldribblinggame.com/wp-content/uploads/2022/05/sfli3.png)
