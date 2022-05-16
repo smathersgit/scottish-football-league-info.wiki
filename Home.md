@@ -24,4 +24,4 @@ Please send any feedback to:
 app@thebeautifuldribblinggame.com
 
 
-![Intro1](http://thebeautifuldribblinggame.com/wp-content/uploads/2022/05/sfli2.png)
+![Intro1](http://thebeautifuldribblinggame.com/wp-content/uploads/2022/05/sfli3.png)
