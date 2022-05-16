@@ -2,7 +2,7 @@
 
 Releases v0.2.4-beta and above are now being made available via Google Play's Internal Test process!
 
-### v0.2.6-beta (xx-May-2022) changes:
+### v0.2.6-beta (16-May-2022) changes:
  * Refactor League Table code to reduce main thread loading
  * Generate clubs' 2021-22 season's records
  * Update web links text to reflect sites
