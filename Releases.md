@@ -2,20 +2,26 @@
 
 Releases v0.2.4-beta and above are now being made available via Google Play's Internal Test process!
 
-### v0.2.5-beta (06-May-2022) changes:
+### v0.2.6-beta (xx-May-2022) changes:
+ * Refactor League Table code to reduce main thread loading
+ * Generate clubs' 2021-22 season's records
+ * Update web links text to reflect sites
+ * Dark Theme Phase 1 - add support functionality
+ * Address rapid club info option selection causing increased nav stack
+ * Map memory leak fix on non-General Club info exit
+ * Highlight selected club in the league results
+ * Change contrast ratio for highlighted league club
 
- Google pre-launch test fixes:
+### v0.2.5-beta (06-May-2022) changes:
  * Enhancement of network security configuration
  * Accessibility touch target size increased
  * Contrast improvement to league navigation buttons
-
- Other updates:
  * Footer button colour scheme changed
  * Fix for Club Info & League season nesting due to rapid selection
  * Minor cosmetic adjustments
  * Web link disclaimer and picture acknowledgements added
  * Map file set versioning introduced to avoid unnecessary file unarchiving
-
+ 
 ### v0.2.4-beta (29-Apr-2022) changes:
  * Fix map related memory leak
  * Various formatting and code tidy changes
