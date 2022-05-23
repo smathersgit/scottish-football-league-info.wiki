@@ -2,48 +2,56 @@
 
 Releases v0.2.4-beta and above are now being made available via Google Play's Internal Test process!
 
+### v0.2.7-beta (24-May-2022) changes:
+ * App start-up improvement
+ * Moved league dates table generation to script and database
+ * Simplified xaml for displaying Main Menu options
+ * Fixed web links header contrast
+ * Now using AOT profiling to improve app responsiveness
+ * Fixed Premiership bottom six clubs position colour contrast
+
 ### v0.2.6-beta (16-May-2022) changes:
- * Refactor League Table code to reduce main thread loading
- * Generate clubs' 2021-22 season's records
- * Update web links text to reflect sites
- * Dark Theme Phase 1 - add support functionality
- * Address rapid club info option selection causing increased nav stack
- * Map memory leak fix on non-General Club info exit
- * Highlight selected club in the league results
- * Change contrast ratio for highlighted league club
+ * Refactored League Table code to reduce main thread loading
+ * Generated clubs' 2021-22 season's records
+ * Updated web links' text to reflect sites
+ * Support infrastructure added for Dark Theme
+ * Fixed rapid club info option selection causing increased nav stack
+ * Map memory leak fixed on non-General Club info exit
+ * Selected club now highlighted in the league results
+ * Changed contrast ratio for highlighted league club
 
 ### v0.2.5-beta (06-May-2022) changes:
- * Enhancement of network security configuration
+ * Enhanced network security configuration
  * Accessibility touch target size increased
  * Contrast improvement to league navigation buttons
  * Footer button colour scheme changed
  * Fix for Club Info & League season nesting due to rapid selection
  * Minor cosmetic adjustments
  * Web link disclaimer and picture acknowledgements added
- * Map file set versioning introduced to avoid unnecessary file unarchiving
+ * Map fileset versioning introduced to avoid unnecessary file unarchiving
  
 ### v0.2.4-beta (29-Apr-2022) changes:
- * Fix map related memory leak
+ * Fixed map related memory leak
  * Various formatting and code tidy changes
  * Change logo and splashscreen android enhancement user
  * Add a Privacy Policy page to About options
- * Make Records the last option
- * Update 3rd Lanark's grounds with Victoria Park location
- * Add League History pages
- * Rename app to Scottish Football League Info in prep for Google Play
- * Fix Alloa & Clyde related zero length map tile images
- * Replace Berwick Rangers map tiles with detailed ones
- * Remove scrollview usage from league table page
- * Reduce height of club header buttons
- * Update league results and league split club data
- * Update Cowdenbeath, Armadale, and Annan club info
- * Re-enable ground map feature
- * Change ground map references to only use NLS tiles from Maptiler
- * Add club location map to club general info page
- * Add map attribution labels which launch sites on hybridwebview
- * Add sub-menu to club info seasons option
- * Update ground map tiles selection method
- * Introduce map tile caching for offline use
+ * Made Records the last option
+ * Updated 3rd Lanark's grounds with Victoria Park location
+ * Added League History pages
+ * Renamed app to Scottish Football League Info in prep for Google Play
+ * Fixed Alloa & Clyde related zero length map tile images
+ * Replaced Berwick Rangers map tiles with detailed ones
+ * Removed scrollview usage from league table page
+ * Reduced height of club header buttons
+ * Updated league results and league split club data
+ * Updated Cowdenbeath, Armadale, and Annan club info
+ * Re-enabled ground map feature
+ * Changed ground map references to only use NLS tiles from Maptiler
+ * Added club location map to club general info page
+ * Map attribution labels implemented
+ * Club info seasons option added
+ * Updated ground map tiles selection method
+ * Introduced map tile caching for offline use
 
 ### v0.2.3-beta (26-Mar-2022) changes:
  * Fix website links for former League clubs
