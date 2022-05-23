@@ -33,9 +33,9 @@ Releases v0.2.4-beta and above are now being made available via Google Play's In
 ### v0.2.4-beta (29-Apr-2022) changes:
  * Fixed map related memory leak
  * Various formatting and code tidy changes
- * Change logo and splashscreen android enhancement user
- * Add a Privacy Policy page to About options
- * Made Records the last option
+ * Changed logo and splashscreen
+ * Added a Privacy Policy page to About options
+ * Made Records the last Club Info option
  * Updated 3rd Lanark's grounds with Victoria Park location
  * Added League History pages
  * Renamed app to Scottish Football League Info in prep for Google Play
