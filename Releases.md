@@ -3,6 +3,7 @@
 Releases v0.2.4-beta and above are now being made available via Google Play's Internal Test process!
 
 ### v0.2.7-beta (24-May-2022) changes:
+ * Complete season 2021-22 results
  * App start-up improvement
  * Moved league dates table generation to script and database
  * Simplified xaml for displaying Main Menu options
