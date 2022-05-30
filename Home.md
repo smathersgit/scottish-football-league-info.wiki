@@ -3,7 +3,7 @@
 Comprehensive club information plus full results & tables from 1890 to date.
 
 A unique app containing a wealth of Scottish Football League related features:-
- - Information on all past and present league clubs, from Aberdeen to Vale of Leven
+ - Information on all past and present league clubs, from Abercorn to Vale of Leven
  - Images of current club strips or that worn by former clubs prior to leaving the league
  - Club League appearances and titles summary
  - Selectable season-by-season club final standings for quick full table and results access 
