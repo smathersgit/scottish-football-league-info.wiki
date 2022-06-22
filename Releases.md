@@ -1,6 +1,15 @@
 <img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/reshot-icon-schedule-planning.png" width="64">
 
-Releases v0.2.4-beta and above are now being made available via Google Play's Internal Test process!
+Releases v0.2.4-beta and above are now being made available via Google Play's Internal or Open Test process!
+
+### v0.2.8-beta (22-Jun-2022) changes:
+ * Alloa and Hamilton's origins amended
+ * Change text formatting on Club Info General page
+ * Added user preferences for browser and dark mode
+ * Different web link icon for internal and external browser
+ * Pie and Bovril launch URL changed
+ * NLS map attribution URL updated
+ * Included all clubs' record victories and defeats
 
 ### v0.2.7-beta (24-May-2022) changes:
  * Completed season 2021-22 results
