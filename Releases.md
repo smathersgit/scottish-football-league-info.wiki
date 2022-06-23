@@ -2,6 +2,12 @@
 
 Releases v0.2.4-beta and above are now being made available via Google Play's Internal or Open Test process!
 
+### v0.2.9-beta (23-Jun-2022) changes:
+ * Changed user preference switch heights to 48dp
+ * Fixed talkback accessibility user switches and history issues
+ * Minor updates to Hearts, Hibs and Arthurlie
+ * Refactored map code and updated support packages
+
 ### v0.2.8-beta (22-Jun-2022) changes:
  * Alloa and Hamilton's origins amended
  * Change text formatting on Club Info General page
