@@ -8,7 +8,8 @@ Releases v0.2.4-beta and above are now being made available via Google Play's In
  * Minor updates to Hearts, Hibs and Arthurlie
  * Refactored map code and updated support packages
  * Berwick Rangers 1884 foundation update
- * Ayr United Somerset Park re-development info
+ * Ayr United Somerset Park 1924 re-development info
+ * Brechin City's first ground information added
 
 ### v0.2.8-beta (22-Jun-2022) changes:
  * Alloa and Hamilton's origins amended
