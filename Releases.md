@@ -1,6 +1,6 @@
 <img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/reshot-icon-schedule-planning.png" width="64">
 
-Releases v0.2.4-beta and above are now being made available via Google Play's Internal or Open Test process!
+Releases v0.2.8-beta and above are now being made available via Google Play's Open Test process!
 
 ### v1.0.0 (TBD) changes:
  * Changed user preference switch heights to 48dp
@@ -10,8 +10,8 @@ Releases v0.2.4-beta and above are now being made available via Google Play's In
  * Ayr United Somerset Park 1924 re-development info
  * Brechin City's first ground information added
  * Minor updates to Hearts, Hibs and Arthurlie and other clubs
- * Now First or Earliest recorded match section in general info
- * SFA membership date section added
+ * Separate First or Earliest recorded match general info sections
+ * SFA membership date general info section added
 
 ### v0.2.8-beta (22-Jun-2022) changes:
  * Alloa and Hamilton's origins amended
