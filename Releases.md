@@ -12,6 +12,7 @@ Releases v0.2.8-beta and above are now being made available via Google Play's Op
  * Minor updates to Hearts, Hibs and Arthurlie and other clubs
  * Separate First and Earliest recorded match general info sections
  * SFA membership date general info section added
+ * User Guide added in place of Help page
 
 ### v0.2.8-beta (22-Jun-2022) changes:
  * Alloa and Hamilton's origins amended
