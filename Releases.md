@@ -10,7 +10,7 @@ Releases v0.2.8-beta and above are now being made available via Google Play's Op
  * Ayr United Somerset Park 1924 re-development info
  * Brechin City's first ground information added
  * Minor updates to Hearts, Hibs and Arthurlie and other clubs
- * Separate First or Earliest recorded match general info sections
+ * Separate First and Earliest recorded match general info sections
  * SFA membership date general info section added
 
 ### v0.2.8-beta (22-Jun-2022) changes:
