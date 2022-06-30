@@ -2,14 +2,16 @@
 
 Releases v0.2.4-beta and above are now being made available via Google Play's Internal or Open Test process!
 
-### v0.2.9-beta (TBD) changes:
+### v1.0.0 (TBD) changes:
  * Changed user preference switch heights to 48dp
- * Fixed talkback accessibility user switches and history issues
- * Minor updates to Hearts, Hibs and Arthurlie
+ * Fixed Talkback accessibility user switches and history issues
  * Refactored map code and updated support packages
- * Berwick Rangers 1884 foundation update
+ * Berwick Rangers 1884 foundation details update
  * Ayr United Somerset Park 1924 re-development info
  * Brechin City's first ground information added
+ * Minor updates to Hearts, Hibs and Arthurlie and other clubs
+ * Now First or Earliest recorded match section in general info
+ * SFA membership date section added
 
 ### v0.2.8-beta (22-Jun-2022) changes:
  * Alloa and Hamilton's origins amended
