@@ -12,7 +12,16 @@ Releases v0.2.8-beta and above are now being made available via Google Play's Op
  * Minor updates to Hearts, Hibs and Arthurlie and other clubs
  * Separate First and Earliest recorded match general info sections
  * SFA membership date general info section added
- * User Guide added in place of Help page
+ * Embedded User Guide added in place of Help page
+ * Minimised app start up Asset file copying
+ * Moved start-up map file copying to background thread to fix ANR
+ * League Table title left right swipe for previous & next league
+ * Information updates for Dundee, Celtic, Rangers plus others
+ * Support for Creative Common image licenses
+ * Numerous Public Domain & Creative Common images added to Club Info pages
+ * Clubs now listed in alphabet based groupings
+ * Bonnyrigg Rose club information page added
+ * Dundee's Carolina Port ground location now known
 
 ### v0.2.8-beta (22-Jun-2022) changes:
  * Alloa and Hamilton's origins amended
