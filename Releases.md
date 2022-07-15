@@ -13,7 +13,7 @@ Releases v0.2.8-beta and above are now being made available via Google Play's Op
  * Separate First and Earliest recorded match general info sections
  * SFA membership date general info section added
  * Embedded User Guide added in place of Help page
- * Minimised app start up Asset file copying
+ * Optimised app start up Asset file copying
  * Moved start-up map file copying to background thread to fix ANR
  * League Table title left right swipe for previous & next league
  * Information updates for Dundee, Celtic, Rangers plus others
