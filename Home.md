@@ -3,19 +3,20 @@
 Comprehensive club information plus full results & tables from 1890 to date.
 
 A unique app containing a wealth of Scottish Football League related features:-
- - Information on all past and present league clubs, from Abercorn to Vale of Leven
- - Images of current club strips or that worn by former clubs prior to leaving the league
- - Club League appearances and titles summary
- - Selectable season-by-season club final standings for quick full table and results access 
- - Miscellaneous records for both Tier 1 and All Tiers leagues, e.g. highest win, defeat etc.  
- - Display of historic ground locations, where known, on present and old offline maps
- - Quick launch of clubs' official websites and history pages
  - League tables and results for all divisions from 1890 to 2022
- - Table modes for Home & Away records, Goal Ave. or Difference (season specific) 
- - League date navigation for viewing table standings and results for any match day
- - Colour coded Elected, Demoted, Promoted and Relegated clubs
+ - Table modes for Home & Away records, Goal Difference etc.
+ - League table match date navigation
+ - Club's season results options of All, Home, or Away
  - Full end-of-season play-off results
- - Club's season league results options of All, Home, or Away display format
+ - Miscellaneous records for Tier 1 and All Tiers leagues
+ - Past and present league club info from Abercorn to Vale of Leven
+ - General club information including newly uncovered history
+ - Club league appearances and titles summary
+ - Club's league head-to-head records
+ - Selectable season-by-season club final league table standings
+ - Images of present and former clubs' strips
+ - Historic ground locations using offline maps
+ - Quick launch of clubs' official websites and history pages
 
 Regular updates incorporating new club information plus other enhancements.
  
