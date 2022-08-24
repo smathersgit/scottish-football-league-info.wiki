@@ -2,7 +2,16 @@
 
 Releases v0.2.8-beta and above are now being made available via Google Play's Open Test process!
 
-### v1.0.0 (TBD) changes:
+### v1.0.1 (24-Aug-2022) changes:
+ * Albion Rovers, Alloa, Arthurlie, Broxburn & FC Edinburgh updates
+ * Clydebank, Dundee, Morton, Stirling, Stranraer & 3rd Lanark updates
+ * Several league void match amendments
+ * League table generation further optimised
+ * Goal Average introduction correction from 1908-09 to 1907-08
+ * Club's league head-to-head records added
+ * Numerous typos corrected
+
+### v1.0.0 (22-Jul-2022) changes:
  * Changed user preference switch heights to 48dp
  * Fixed Talkback accessibility user switches and history issues
  * Refactored map code and updated support packages
