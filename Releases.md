@@ -1,6 +1,6 @@
 <img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/reshot-icon-schedule-planning.png" width="64">
 
-Releases v0.2.8-beta and above are now being made available via Google Play's Open Test process!
+Releases v0.2.8-beta and above are now being made available via Google Play's Early Access process!
 
 ### v1.0.1 (24-Aug-2022) changes:
  * Albion Rovers, Alloa, Arthurlie, Broxburn & FC Edinburgh updates
