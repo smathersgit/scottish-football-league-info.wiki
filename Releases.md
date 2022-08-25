@@ -2,6 +2,10 @@
 
 Releases v0.2.8-beta and above are now being made available via Google Play's Early Access process!
 
+### v1.0.2 (25-Aug-2022) changes:
+ * Targeting Android 12.0 as per Google Play requirements
+ * Bo'ness general information update
+
 ### v1.0.1 (24-Aug-2022) changes:
  * Albion Rovers, Alloa, Arthurlie, Broxburn & FC Edinburgh updates
  * Clydebank, Dundee, Morton, Stirling, Stranraer & 3rd Lanark updates
