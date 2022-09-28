@@ -11,7 +11,7 @@ A unique app containing a wealth of Scottish Football League related features:-
  - Miscellaneous records for Tier 1 and All Tiers leagues
  - Past and present league club info from Abercorn to Vale of Leven
  - General club information including newly uncovered history
- - Club league appearances and titles summary
+ - Club league appearances, titles and Cups summary
  - Club's league head-to-head records
  - Selectable season-by-season club final league table standings
  - Images of present and former clubs' strips
