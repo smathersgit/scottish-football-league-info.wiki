@@ -3,14 +3,16 @@
 Release v1.0.2 and above are available from Google Play!
 
 ### v1.1.0 (In progress) changes:
- * 2022-23 club strip images from historical kits
- * Earliest known club kits added
- * Linthouse information update
- * European and domestic cup wins added
- * St Bernard's defunct update including Leith merger 
+ * Earliest & 2022-23 club kit updates from historical kits
+ * Linthouse info additions including president photo
+ * European and domestic cup wins
+ * St Bernard's defunct update including Leith merger
  * Club crests moved to background image
  * Temp file removal freeing 45MB memory
- * Club information pages makeover plus faster loading
+ * Club Info pages makeover including rapid loading
+ * Pinch zoom support for Club Info and User Guide
+ * Family photo of James Rigg - 1st Alloa Captain
+ * Misc updates and images including King's Park bombing
 
 ### v1.0.2 (25-Aug-2022) changes:
  * Targeting Android 12.0 as per Google Play requirements
