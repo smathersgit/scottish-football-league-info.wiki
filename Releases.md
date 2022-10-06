@@ -2,7 +2,7 @@
 
 Release v1.0.2 and above are available from Google Play!
 
-### v1.1.0 (In progress) changes:
+### v1.1.0 (06-Oct-2022) changes:
  * Earliest & 2022-23 club kit updates from historical kits
  * Linthouse info additions including president photo
  * European and domestic cup wins
