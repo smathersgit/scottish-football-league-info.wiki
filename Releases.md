@@ -1,6 +1,22 @@
 <img src="http://thebeautifuldribblinggame.com/wp-content/uploads/2021/10/reshot-icon-schedule-planning.png" width="64">
 
-Release v1.0.2 and above are available from Google Play!
+### v1.1.4 (02-Nov-2022) changes:
+ * Fix for 2019-20 league table PPG mode crash
+
+### v1.1.3 (31-Oct-2022) changes:
+ * Pinch zoom, fast load, and day of week for results pages
+ * Rapid match date navigation for league tables
+ * Maps load change enabling faster first boot
+ * Reduced app memory requirement by c.40MB
+ * Tier 1 top league scorer(s) added
+ * League Records page load improvement
+ * New sketches and pictures added
+ * Clyde origins update and close ties to rowing club
+ * Vale of Leven info update including Loving Cup
+
+### v1.1.2 (12-Oct-2022) changes:
+ * Fix for occasional club info page button and header issue
+ * Pinch zoom support for History, Version, and Notices pages
 
 ### v1.1.1 (07-Oct-2022) changes:
  * Security vulnerability fix for JQuery
