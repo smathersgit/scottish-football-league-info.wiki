@@ -10,7 +10,6 @@ Below is a list of outstanding match details and information:
 * 😭 When 16-Jan-1915 St Johnstone v Cowdenbeath match wasn't recognised by League as an official game. (c. 26 Jan?)
 * 😍 Galston v Mid-Annandale match result & date.  **(Update: 1-4 23-Apr-1924)**
 * 😍 Dykehead v Beith match result & date. **(Update: 5-1 28-Apr-1924)**
-* 😍 Helensburgh v Dykehead match result & date. **(Update: 1-0 08-Apr-1925)**
 * 😍 Solway Star  v Royal Albert match result & date. **(Update: 1-0 13-Apr-1925)**
 * 😍 Peebles Rovers v Leith Athletic match result & date. **(Update: 1-1 20-Apr-1925)**
 * 😍 Clackmannan v Dykehead match result & date. **(Update: 1-1 21-Apr-1925)**
