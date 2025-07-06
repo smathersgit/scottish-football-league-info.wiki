@@ -3,7 +3,7 @@
 Comprehensive club information plus full results & tables from 1890 to date.
 
 A unique app containing a wealth of Scottish Football League related features:-
- - League tables and results for all divisions from 1890 to 2022
+ - League tables and results for all divisions from 1890 to 2024
  - Table modes for Home & Away records, Goal Difference etc.
  - League table match date navigation
  - Club's season results options of All, Home, or Away
